@@ -59,8 +59,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/on7xelte/proprietary/lib/hw/fingerprint.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/fingerprint.exynos5.so \
     vendor/samsung/on7xelte/proprietary/lib/hw/gatekeeper.exynos7870.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/gatekeeper.exynos7870.so \
     vendor/samsung/on7xelte/proprietary/lib/hw/gps.default.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/gps.default.so \
-    vendor/samsung/on7xelte/proprietary/lib/hw/gralloc.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/gralloc.exynos5.so \
-    vendor/samsung/on7xelte/proprietary/lib/hw/hwcomposer.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/hwcomposer.exynos5.so \
     vendor/samsung/on7xelte/proprietary/lib/hw/keystore.exynos7870.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/keystore.exynos7870.so \
     vendor/samsung/on7xelte/proprietary/lib/hw/memtrack.exynos5.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/memtrack.exynos5.so \
     vendor/samsung/on7xelte/proprietary/lib/hw/sensors.universal7870.so:$(TARGET_COPY_OUT_SYSTEM)/lib/hw/sensors.universal7870.so \
@@ -77,24 +75,10 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/on7xelte/proprietary/lib/libaudio-ril.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libaudio-ril.so \
     vendor/samsung/on7xelte/proprietary/lib/libbauthserver.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libbauthserver.so \
     vendor/samsung/on7xelte/proprietary/lib/libbauthtzcommon.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libbauthtzcommon.so \
-    vendor/samsung/on7xelte/proprietary/lib/libcsc.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libcsc.so \
     vendor/samsung/on7xelte/proprietary/lib/libegis_fp_normal_sensor_test.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libegis_fp_normal_sensor_test.so \
     vendor/samsung/on7xelte/proprietary/lib/libexynoscamera.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynoscamera.so \
     vendor/samsung/on7xelte/proprietary/lib/libexynoscamera3.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynoscamera3.so \
-    vendor/samsung/on7xelte/proprietary/lib/libexynosdisplay.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosdisplay.so \
-    vendor/samsung/on7xelte/proprietary/lib/libexynosgscaler.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosgscaler.so \
-    vendor/samsung/on7xelte/proprietary/lib/libexynosscaler.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosscaler.so \
-    vendor/samsung/on7xelte/proprietary/lib/libexynosutils.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosutils.so \
-    vendor/samsung/on7xelte/proprietary/lib/libexynosv4l2.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosv4l2.so \
-    vendor/samsung/on7xelte/proprietary/lib/libfimg.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libfimg.so \
     vendor/samsung/on7xelte/proprietary/lib/libfloatingfeature.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libfloatingfeature.so \
-    vendor/samsung/on7xelte/proprietary/lib/libhdmi.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhdmi.so \
-    vendor/samsung/on7xelte/proprietary/lib/libhwc2on1adapter.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwc2on1adapter.so \
-    vendor/samsung/on7xelte/proprietary/lib/libhwc2onfbadapter.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwc2onfbadapter.so \
-    vendor/samsung/on7xelte/proprietary/lib/libhwcutils.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwcutils.so \
-    vendor/samsung/on7xelte/proprietary/lib/libhwjpeg.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwjpeg.so \
-    vendor/samsung/on7xelte/proprietary/lib/libion_exynos.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libion_exynos.so \
-    vendor/samsung/on7xelte/proprietary/lib/libmpp.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libmpp.so \
     vendor/samsung/on7xelte/proprietary/lib/liboemcrypto.so:$(TARGET_COPY_OUT_SYSTEM)/lib/liboemcrypto.so \
     vendor/samsung/on7xelte/proprietary/lib/libprotobuf-cpp-N.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libprotobuf-cpp-N.so \
     vendor/samsung/on7xelte/proprietary/lib/libprotobuf-cpp-fooo.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libprotobuf-cpp-fooo.so \

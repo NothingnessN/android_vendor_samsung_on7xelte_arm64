@@ -21,21 +21,23 @@ ifeq ($(TARGET_DEVICE),on7xelte)
 include $(CLEAR_VARS)
 LOCAL_MODULE := libGLES_mali
 LOCAL_MODULE_OWNER := samsung
-LOCAL_SRC_FILES := proprietary/vendor/lib/egl/libGLES_mali.so
-LOCAL_MULTILIB := 32
+LOCAL_SRC_FILES_64 := proprietary/vendor/lib64/egl/libGLES_mali.so
+LOCAL_SRC_FILES_32 := proprietary/vendor/lib/egl/libGLES_mali.so
+LOCAL_MULTILIB := both
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_CLASS := SHARED_LIBRARIES
 LOCAL_MODULE_SUFFIX := .so
 LOCAL_CHECK_ELF_FILES := false
-LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR_SHARED_LIBRARIES)/egl
-SYMLINKS := $(TARGET_OUT)/vendor
+LOCAL_MODULE_PATH_32 := $($(TARGET_2ND_ARCH_VAR_PREFIX)TARGET_OUT_VENDOR_SHARED_LIBRARIES)/egl
+LOCAL_MODULE_PATH_64 := $(TARGET_OUT_VENDOR_SHARED_LIBRARIES)/egl
+
+SYMLINKS := $(TARGET_OUT_VENDOR)
 $(SYMLINKS):
-	@echo "Symlink: vulkan.exynos5.so"
-	@mkdir -p $@/lib/hw
-	$(hide) ln -sf ../egl/libGLES_mali.so $@/lib/hw/vulkan.exynos5.so
-	@echo "Symlink: libOpenCL.so.1.1"
+	@mkdir -p $@/lib/hw $@/lib64/hw
+	$(hide) ln -sf ../egl/libGLES_mali.so $@/lib/hw/vulkan.universal7870.so
+	$(hide) ln -sf ../egl/libGLES_mali.so $@/lib64/hw/vulkan.universal7870.so
 	$(hide) ln -sf egl/libGLES_mali.so $@/lib/libOpenCL.so.1.1
+	$(hide) ln -sf egl/libGLES_mali.so $@/lib64/libOpenCL.so.1.1
 ALL_MODULES.$(LOCAL_MODULE).INSTALLED := \
 	$(ALL_MODULES.$(LOCAL_MODULE).INSTALLED) $(SYMLINKS)
-include $(BUILD_PREBUILT)
-endif
+include $(BUILD_PREBUILT)endif
