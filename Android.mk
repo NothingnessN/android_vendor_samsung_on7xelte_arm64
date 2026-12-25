@@ -40,4 +40,5 @@ $(SYMLINKS):
 	$(hide) ln -sf egl/libGLES_mali.so $@/lib64/libOpenCL.so.1.1
 ALL_MODULES.$(LOCAL_MODULE).INSTALLED := \
 	$(ALL_MODULES.$(LOCAL_MODULE).INSTALLED) $(SYMLINKS)
-include $(BUILD_PREBUILT)endif
+include $(BUILD_PREBUILT)
+endif
