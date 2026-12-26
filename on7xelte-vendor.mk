@@ -127,3 +127,11 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libGLES_mali
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libcsc.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libcsc.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libexynosgscaler.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosgscaler.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libexynosscaler.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosscaler.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libexynosutils.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosutils.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libexynosv4l2.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libexynosv4l2.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libfimg.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libfimg.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libhwjpeg.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libhwjpeg.so
+PRODUCT_COPY_FILES += vendor/samsung/on7xelte/proprietary/lib/libion_exynos.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libion_exynos.so
