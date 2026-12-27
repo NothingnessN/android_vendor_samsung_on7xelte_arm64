@@ -1,0 +1,8 @@
+android_app_import {
+    name: "imsservice",
+    apk: "system/priv-app/imsservice/imsservice.apk",
+    certificate: "platform",
+    privileged: true,
+    dex_preopt: { enabled: false },
+    enforce_uses_libs: false,
+}
