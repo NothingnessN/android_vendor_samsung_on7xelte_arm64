@@ -14,7 +14,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/on7xelte/ims/system/etc/init/imsd.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/imsd.rc \
     vendor/samsung/on7xelte/ims/system/lib/libSRTP.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libSRTP.so \
     vendor/samsung/on7xelte/ims/system/lib/libsec-ims.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libsec-ims.so \
-    vendor/samsung/on7xelte/ims/system/lib/libsec-ims.so:$(TARGET_COPY_OUT_SYSTEM)/lib/imsservice/libsec-ims.so \
+    vendor/samsung/on7xelte/ims/abi_marker:$(TARGET_COPY_OUT_SYSTEM)/priv-app/imsservice/lib/arm/abi_marker \
     vendor/samsung/on7xelte/ims/system/lib/libaresdns.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libaresdns.so \
     vendor/samsung/on7xelte/ims/system/lib/libevs_float.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libevs_float.so \
     vendor/samsung/on7xelte/ims/system/lib/libmediarelayengine.so:$(TARGET_COPY_OUT_SYSTEM)/lib/libmediarelayengine.so \
